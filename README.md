@@ -6,7 +6,7 @@
 <p>
   Welcome to my page!<br/>
   I'm <b>Fanis Moutso</b>, a Junior Web Developer from
-  🇬🇷 <b>Athens, Greece</b>,
+  <img src="assets/greece-round-flag.jpg" width="18" height="18" alt="Greece flag"/> <b>Athens, Greece</b>,
   currently building frontend and full-stack projects at
   <a href="https://github.com/hellasweb"><b>@hellasweb</b></a>.
 </p>
@@ -110,7 +110,7 @@
   <li>⚡ Languages: Greek · English · Albanian</li>
 </ul>
 
-<h3>Welcome to 🇬🇷 Athens!</h3>
+<h3>Welcome to <img src="assets/greece-round-flag.jpg" width="18" height="18" alt="Greece flag"/> Athens!</h3>
 <p>
   <a href="https://fanismoutso.me/">
     <img src="https://fanismoutso.me/image/Cartoon_Fanis.png" width="180" alt="Cartoon illustration of Fanis Moutso from fanismoutso.me"/>
