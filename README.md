@@ -6,14 +6,9 @@
 <p>
   Welcome to my page!<br/>
   I'm <b>Fanis Moutso</b>, a Junior Web Developer from
-  <img src="https://cdn-icons-png.flaticon.com/512/197/197561.png" width="13"/> <b>Athens, Greece</b>,
+  🇬🇷 <b>Athens, Greece</b>,
   currently building frontend and full-stack projects at
   <a href="https://github.com/hellasweb"><b>@hellasweb</b></a>.
-</p>
-
-<p>
-  I turn coffee into clean, responsive UIs — and I'm leveling up toward full-stack so I can ship complete web solutions end to end.
-  Open to new opportunities.
 </p>
 
 <h3>Things I code with</h3>
@@ -115,7 +110,7 @@
   <li>⚡ Languages: Greek · English · Albanian</li>
 </ul>
 
-<h3>Καλώς ήρθατε στην <img src="https://cdn-icons-png.flaticon.com/512/197/197561.png" width="13"/> Αθήνα!</h3>
+<h3>Welcome to 🇬🇷 Athens!</h3>
 <p>
   <a href="https://fanismoutso.me/">
     <img src="https://fanismoutso.me/image/Cartoon_Fanis.png" width="180" alt="Cartoon illustration of Fanis Moutso from fanismoutso.me"/>
@@ -125,16 +120,6 @@
   Based in Athens and working across Greece — check out my interactive portfolio at
   <a href="https://fanismoutso.me/"><b>fanismoutso.me</b></a>
   (journey map, projects, and a playful terminal UI).
-</p>
-
-<h3>GitHub snapshot</h3>
-<p>
-  <a href="https://github.com/Fanis3310">
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=Fanis3310&show_icons=true&theme=transparent&hide_border=true&count_private=false" alt="Fanis3310 GitHub stats" />
-  </a>
-  <a href="https://github.com/Fanis3310">
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fanis3310&layout=compact&theme=transparent&hide_border=true" alt="Fanis3310 top languages" />
-  </a>
 </p>
 
 <h3>Where to find me</h3>
